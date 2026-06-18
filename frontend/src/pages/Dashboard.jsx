@@ -198,7 +198,7 @@ export default function Dashboard({ user }) {
             <div className="flex justify-between items-center mb-5">
               <div className="flex items-center space-x-2.5">
                 <Users className="h-5 w-5 text-indigo-400" />
-                <h2 className="text-lg font-bold text-white">Kelompok Tugas</h2>
+                <h2 className="text-lg font-bold text-white">Kelompok 4</h2>
               </div>
               <button 
                 onClick={fetchMembers}

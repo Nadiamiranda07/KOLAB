@@ -5,23 +5,23 @@ module.exports = {
   async up (queryInterface, Sequelize) {
     await queryInterface.bulkInsert('assignment_members', [
       {
-        nim: '13521001',
-        name: 'Alice Johnson',
-        role: 'Cloud Architect / Backend Developer',
+        nim: '102022300070',
+        name: 'Nadia Miranda',
+        role: 'Project Manager & Cloud Architect',
         createdAt: new Date(),
         updatedAt: new Date()
       },
       {
-        nim: '13521002',
-        name: 'Bob Smith',
-        role: 'Frontend Developer / UI Designer',
+        nim: '102022300039',
+        name: 'Farisa Huwaida',
+        role: 'Frontend Developer',
         createdAt: new Date(),
         updatedAt: new Date()
       },
       {
-        nim: '13521003',
-        name: 'Charlie Brown',
-        role: 'DevOps Engineer / System Administrator',
+        nim: '102022330193',
+        name: 'Amanda Zuhra A',
+        role: 'Backend Developer & DevOps',
         createdAt: new Date(),
         updatedAt: new Date()
       }
