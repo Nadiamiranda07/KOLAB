@@ -1,4 +1,6 @@
-require('dotenv').config(); // Ini kunci agar CLI bisa membaca file .env
+const path = require('path');
+require('dotenv').config({ path: path.resolve(__dirname, '../.env') }); // Ini kunci agar CLI bisa membaca file .env
+
 
 module.exports = {
   development: {
